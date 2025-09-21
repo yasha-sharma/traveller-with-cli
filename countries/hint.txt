@@ -1,0 +1,8 @@
+Hints:
+
+1. Use cd to change location.
+2. Use grep to find where the flags are.
+3. ls to list names.
+4. to run a file source filename.sh. eg: source myscript.sh
+5. to pass argument to filename ./filename argument.
+6. use cd .. to go back.

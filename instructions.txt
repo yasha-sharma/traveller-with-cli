@@ -1,0 +1,22 @@
+Your Mission:
+You are a traveller choosing between 5 countries.
+
+Rules:
+Choose a country and search for its flag.
+If you pick the wrong flag → Go to prison.
+
+Right flag: Reach a country.
+
+End Game:
+Successfully reach a destination → Victory.
+Wrong move → Prison or Game Over.
+
+List for hints if given and then you better know how to display a hints.
+
+Let's play:
+
+Choose a country you would like to visit.
+
+To see the list of countries go to the countries folder and list all countries.
+
+Before entering a country, don't forget to search for its flag, if you forget, you will loose.

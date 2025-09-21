@@ -1,0 +1,10 @@
+Choose one of the flag from below and don't forget to carry it with you when you enter a country. You can always look for hints.
+
+flag1
+flag2
+flag3
+flag4
+flag5
+
+Now go back (you can use hint) and now run your country with its flag.
+
